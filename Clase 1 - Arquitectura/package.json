@@ -1,0 +1,16 @@
+{
+  "name": "shipnow",
+  "version": "1.0.0",
+  "description": "ShipNow API - punto de partida Clase 1 (caos)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  }
+}
