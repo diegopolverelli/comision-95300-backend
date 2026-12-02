@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Prueba</h2>
+    <div id="datos"></div>
+    <img src="backend.jfif" alt="Imagen" width="300">
+
+    <script>
+        const divDatos=document.getElementById("datos")
+        const buscarDatos=async()=>{
+            const respuesta=await fetch("http://localhost:3000/")
+            const datos=await respuesta.json()
+            divDatos.textContent=JSON.stringify(datos)
+        }
+        buscarDatos()
+    </script>
+</body>
+</html>

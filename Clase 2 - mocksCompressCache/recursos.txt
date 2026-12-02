@@ -1,0 +1,8 @@
+https://chancejs.com/index.html
+https://fakerjs.dev/
+
+
+String de conexión a MongoDB Atlas
+MONGO_URL=mongodb+srv://coderhouse:codercoder2023@cluster0.wpxpupc.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+
+MONGO_URL=mongodb://127.0.0.1:27017/shipnow
